@@ -163,7 +163,7 @@ y = 9   ##########
 |---|---|---|
 | 1. Команда rest | `Actions.cs`, `Game.cs`, `Commands.cs` | Метод `Actions.Rest(Game game)` (+2 HP через `player.Heal(2)`); ветка `case "rest"` в `Game.Execute` (тратит ход); добавлена `rest` в `Commands.Help` |
 | 2. Команда monsters | `Renderer.cs`, `Game.cs`, `Commands.cs` | Метод `Renderer.MonstersText(Monster[] monsters)` (список живых монстров или «Монстров не осталось.»); ветка `case "monsters"` в `Game.Execute` (ход не тратит); добавлена `monsters` в `Commands.Help` |
-| 3. Команда sell N | | |
+| 3. Команда sell N | `Shop.cs`, `Actions.cs`, `Game.cs`, `Commands.cs` | Метод `Shop.Sell(Player player, int number)` (продажа за `item.Price / 2`, запрет продажи ключа); метод `Actions.Sell(Game game, int number)` (проверка клетки `$`); ветка `case "sell"` в `Game.Execute` (тратит ход); добавлена `sell N` в `Commands.Help` |
 
 ## Как выполнить
 
