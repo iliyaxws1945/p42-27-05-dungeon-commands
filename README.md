@@ -162,7 +162,7 @@ y = 9   ##########
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
 | 1. Команда rest | `Actions.cs`, `Game.cs`, `Commands.cs` | Метод `Actions.Rest(Game game)` (+2 HP через `player.Heal(2)`); ветка `case "rest"` в `Game.Execute` (тратит ход); добавлена `rest` в `Commands.Help` |
-| 2. Команда monsters | | |
+| 2. Команда monsters | `Renderer.cs`, `Game.cs`, `Commands.cs` | Метод `Renderer.MonstersText(Monster[] monsters)` (список живых монстров или «Монстров не осталось.»); ветка `case "monsters"` в `Game.Execute` (ход не тратит); добавлена `monsters` в `Commands.Help` |
 | 3. Команда sell N | | |
 
 ## Как выполнить
