@@ -25,7 +25,7 @@ public class Game
     }
 
     // Выполняет одну команду игрока и возвращает сообщение для него.
-    // Команды w, a, s, d, use и buy тратят ход: после них ходят монстры.
+    // Команды w, a, s, d, use, buy и rest тратят ход: после них ходят монстры.
     // Команды i, shop, help и неизвестные команды ход не тратят.
     public string Execute(string line)
     {
@@ -44,6 +44,7 @@ public class Game
             case "d": message = Actions.Move(this, 1, 0); break;    // вправо: x растёт
             case "use": message = Actions.UseItem(this, number); break;
             case "buy": message = Actions.Buy(this, number); break;
+            case "rest": message = Actions.Rest(this); break;
 
             case "i": return Renderer.BagText(Player);
             case "shop": return Renderer.ShopText(Shop);

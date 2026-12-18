@@ -161,7 +161,7 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Команда rest | | |
+| 1. Команда rest | `Actions.cs`, `Game.cs`, `Commands.cs` | Метод `Actions.Rest(Game game)` (+2 HP через `player.Heal(2)`); ветка `case "rest"` в `Game.Execute` (тратит ход); добавлена `rest` в `Commands.Help` |
 | 2. Команда monsters | | |
 | 3. Команда sell N | | |
 
